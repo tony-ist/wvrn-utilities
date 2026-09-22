@@ -1,9 +1,5 @@
 # That Command
 
-## Setup
+This is `//that` command -- extension to WorldEdit that allows you to select build you are looking at. It selects it until the box is surrounded by air blocks only.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+In `config/that-command.json` config you can change maximum selection area.
