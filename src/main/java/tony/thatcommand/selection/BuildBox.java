@@ -46,8 +46,8 @@ public record BuildBox(BlockPos min, BlockPos max) {
 		);
 	}
 
-	/** The size as {@code x×y×z}, e.g. {@code 12×5×7}. */
+	/** The size as {@code <x>x<y>x<z>}, e.g. {@code 12x5x7}. */
 	public String describeSize() {
-		return sizeX() + "×" + sizeY() + "×" + sizeZ();
+		return sizeX() + "x" + sizeY() + "x" + sizeZ();
 	}
 }
