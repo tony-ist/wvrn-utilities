@@ -8,7 +8,13 @@ Extension to WorldEdit that allows you to select the build you are looking at. I
 
 In `config/wvrn-utilities.json` config you can change maximum selection area.
 
+## No container drops
+
+When a player breaks a container (chest, barrel, furnace, hopper, ...), its items are deleted instead of spilled on the ground. Shulker boxes are not affected: they keep their items inside the dropped box. Explosions and other non-player breaks still spill items as usual.
+
+Turn it off with `"disableContainerDrops": false` in `config/wvrn-utilities.json`.
+
 ## TODO
 
 - Display worldedit selection on scoreboard on the left
-- Don't drop barrel content when it is destroyed by hand
+- //rs aliases

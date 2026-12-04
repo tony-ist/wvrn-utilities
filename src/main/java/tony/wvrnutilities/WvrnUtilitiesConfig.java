@@ -25,6 +25,9 @@ public final class WvrnUtilitiesConfig {
 	/** The most blocks {@code //that} may select; a build that reaches past this is not selected at all. */
 	private long maxVolume = DEFAULT_MAX_VOLUME;
 
+	/** Whether a container a player breaks loses its items instead of spilling them; shulker boxes keep theirs. */
+	private boolean disableContainerDrops = true;
+
 	private WvrnUtilitiesConfig() {
 	}
 
@@ -83,5 +86,10 @@ public final class WvrnUtilitiesConfig {
 	/** The most blocks {@code //that} may select; at least 1. */
 	public long maxVolume() {
 		return maxVolume;
+	}
+
+	/** Whether a container a player breaks loses its items instead of spilling them. */
+	public boolean disableContainerDrops() {
+		return disableContainerDrops;
 	}
 }
