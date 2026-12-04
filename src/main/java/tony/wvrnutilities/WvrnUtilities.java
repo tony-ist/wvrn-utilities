@@ -1,6 +1,7 @@
 package tony.wvrnutilities;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.loader.api.FabricLoader;
 
 import net.minecraft.resources.Identifier;
 
@@ -26,7 +27,12 @@ public class WvrnUtilities implements ModInitializer {
 		LOGGER.info("Hello Fabric world!");
 
 		WvrnUtilitiesConfig.load();
-		ThatSelectCommand.register();
+		// ThatSelectCommand uses WorldEdit classes, so it must not even be loaded when WorldEdit is missing.
+		if (FabricLoader.getInstance().isModLoaded("worldedit")) {
+			ThatSelectCommand.register();
+		} else {
+			LOGGER.info("WorldEdit not found, //that is disabled");
+		}
 	}
 
 	public static Identifier id(String path) {

@@ -6,6 +6,8 @@ A collection of small server-side utilities for Fabric.
 
 Extension to WorldEdit that allows you to select the build you are looking at. It selects it until the box is surrounded by air blocks only.
 
+Requires WorldEdit; without it the command is not registered and the rest of the mod works as usual.
+
 In `config/wvrn-utilities.json` config you can change maximum selection area.
 
 ## No container drops
