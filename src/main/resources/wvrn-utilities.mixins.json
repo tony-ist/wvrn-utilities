@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "tony.thatcommand.client.mixin",
+	"package": "tony.wvrnutilities.mixin",
 	"compatibilityLevel": "JAVA_25",
-	"client": [
-		"ExampleClientMixin"
+	"mixins": [
+		"ExampleMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

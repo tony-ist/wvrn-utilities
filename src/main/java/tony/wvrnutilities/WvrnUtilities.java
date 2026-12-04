@@ -1,4 +1,4 @@
-package tony.thatcommand;
+package tony.wvrnutilities;
 
 import net.fabricmc.api.ModInitializer;
 
@@ -7,10 +7,10 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import tony.thatcommand.command.ThatSelectCommand;
+import tony.wvrnutilities.command.ThatSelectCommand;
 
-public class ThatCommand implements ModInitializer {
-	public static final String MOD_ID = "that-command";
+public class WvrnUtilities implements ModInitializer {
+	public static final String MOD_ID = "wvrn-utilities";
 
 	// This logger is used to write text to the console and the log file.
 	// It is considered best practice to use your mod id as the logger's name.
@@ -25,7 +25,7 @@ public class ThatCommand implements ModInitializer {
 
 		LOGGER.info("Hello Fabric world!");
 
-		ThatCommandConfig.load();
+		WvrnUtilitiesConfig.load();
 		ThatSelectCommand.register();
 	}
 

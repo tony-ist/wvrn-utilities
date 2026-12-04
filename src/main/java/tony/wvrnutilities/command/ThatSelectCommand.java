@@ -1,4 +1,4 @@
-package tony.thatcommand.command;
+package tony.wvrnutilities.command;
 
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.sk89q.worldedit.LocalSession;
@@ -17,9 +17,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.permissions.PermissionCheck;
 
-import tony.thatcommand.ThatCommandConfig;
-import tony.thatcommand.selection.BoxExpansion;
-import tony.thatcommand.selection.BuildBox;
+import tony.wvrnutilities.WvrnUtilitiesConfig;
+import tony.wvrnutilities.selection.BoxExpansion;
+import tony.wvrnutilities.selection.BuildBox;
 
 /**
  * {@code //that}: makes the build the player is looking at their WorldEdit selection. The block in the player's line
@@ -27,7 +27,7 @@ import tony.thatcommand.selection.BuildBox;
  * {@link BoxExpansion}, so the box covers everything connected to that block; the corners are then set as
  * {@code //pos1} and {@code //pos2} would set them. Anything touching the build pulls the box out to cover it, which
  * is why a build should hover in the air: looking at a build standing on the ground would take in the ground, and the
- * command refuses rather than select more than {@link ThatCommandConfig#maxVolume} blocks.
+ * command refuses rather than select more than {@link WvrnUtilitiesConfig#maxVolume} blocks.
  */
 public final class ThatSelectCommand {
 	/** Vanilla permission required to run the command (gamemasters = op level 2 / cheats). */
@@ -58,7 +58,7 @@ public final class ThatSelectCommand {
 		}
 		BlockPos pos = adapter.toBlockPos(target.toVector().toBlockPoint());
 
-		long maxVolume = ThatCommandConfig.get().maxVolume();
+		long maxVolume = WvrnUtilitiesConfig.get().maxVolume();
 		BoxExpansion expansion = BoxExpansion.of(BuildBox.of(pos), source.getLevel(), maxVolume);
 		if (!expansion.enclosed()) {
 			source.sendFailure(Component.literal("The blocks connected to " + pos.toShortString() + " reach past the limit of "

@@ -22,7 +22,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"that-command" {
+		"wvrn-utilities" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

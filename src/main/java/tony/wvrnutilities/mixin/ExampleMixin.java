@@ -1,4 +1,4 @@
-package tony.thatcommand.mixin;
+package tony.wvrnutilities.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;
